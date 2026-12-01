@@ -8045,9 +8045,56 @@
       "source": "Penn State News",
       "date": "2026-11-29",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/slayage-editors-candid.png?h=a7c117a4&amp;itok=wtgddirO"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/penn-states-art-education-program-celebrates-80th-anniversary",
+      "title_cn": "宾州州立艺术教育项目迎八十周年",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-01",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/art-ed-80_2026.jpg?h=677c281b&amp;itok=XmQGYOLt"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/11/can-connor-mirasola-be-psus-next-all-american-heavyweight/",
+      "title_cn": "米拉索拉能否扛起宾州州立重量级大旗",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-01",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-6.46.22-PM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/information-technology/story/downsize-your-data-campaign-phase-adjustment-m365-storage-allocations",
+      "title_cn": "宾州州立大学将分阶段缩减云存储配额",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/engineered-microbes-can-turn-greenhouse-gases-fuel-and-plastics",
+      "title_cn": "改写微生物基因，温室气体变燃料",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-01",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/photo-from-the-ap-video.jpg?h=e7d96b72&amp;itok=2wmE8X0w"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-entertainment/story/dancers-reflect-nittany-ballets-30th-anniversary-nutcracker-tradition",
+      "title_cn": "三十载胡桃夹子，舞者传承假日经典",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-01",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/10/nutracker-finale.jpg?h=42c3df4f&amp;itok=APb8Eu21"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/11/penn-state-goaltender-earns-u-s-world-junior-camp-invite/",
+      "title_cn": "宾州州立门将获美国青年冰球训练营邀请",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-01",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/RyderFetterolf.webp"
     }
   ],
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
