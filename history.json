@@ -8092,9 +8092,56 @@
       "source": "Nittany Sports Now",
       "date": "2026-12-01",
       "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/RyderFetterolf.webp"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/influential-voices-explore-integrity-and-leadership-page",
+      "title_cn": "三位传媒领袖获佩奇中心奖，共话诚信与领导力",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-02",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/2027pagecenterawardsnews.jpeg?h=84071268&amp;itok=1m2TVdlF"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/new-musical-tyrants-continues-its-run-pre-and-post-show-events",
+      "title_cn": "宾州州立新音乐剧《暴君》加演，映前映后活动登场",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-02",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/tyrants-4.jpg?h=6e56a5e2&amp;itok=dsk52yCE"
+    },
+    {
+      "url": "https://www.psu.edu/news/student-affairs/story/gift-rams-support-penn-state-student-emergency-medical-technicians",
+      "title_cn": "校友捐赠改建休息室，致敬学生急救员",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-recruiting-when-each-signee-is-enrolling/",
+      "title_cn": "宾州州立26名新生签约，24人冬季提前入学",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-02",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/04/IMG_0548.jpeg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/qa-marko-shares-update-transformation-workstreams-community-engagement-and",
+      "title_cn": "宾州州立大学转型工作组加速推进",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-02",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/image.jpeg?h=6eb229a4&amp;itok=dGgZ_96l"
+    },
+    {
+      "url": "https://www.psu.edu/news/eberly-college-science/story/exploring-new-ways-disrupt-malaria-parasite",
+      "title_cn": "宾州州立大学获三项资助，探寻疟原虫新弱点",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-02",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/img_1969_43.jpg?h=84071268&amp;itok=ou-v-TVD"
     }
   ],
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
