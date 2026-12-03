@@ -8139,9 +8139,57 @@
       "source": "Penn State News",
       "date": "2026-12-02",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/img_1969_43.jpg?h=84071268&amp;itok=ou-v-TVD"
+    },
+    {
+      "url": "https://www.psu.edu/news/university-libraries/story/fall-2026-student-technology-advisory-reps-named-two-founding-members",
+      "title_cn": "十六名学子入选技术顾问团，两位创始成员将毕业",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-03",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/image4.png?h=6eb229a4&amp;itok=AF8rycbV"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/fourth-year-graphic-design-students-showcase-cumulative-work-exhibition",
+      "title_cn": "通宵之后，设计新生交出四年答卷",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-03",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/allnite_psnews.jpg?h=b78320da&amp;itok=BJ4i79V6"
+    },
+    {
+      "url": "https://www.psu.edu/news/brandywine/story/rosenbergs-invest-175000-future-social-impact-penn-state-brandywine",
+      "title_cn": "罗森伯格夫妇再捐巨款，社会影响力中心获注新动力",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-03",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/david-and-margie-rosenberg-2.jpg?h=69234550&amp;itok=bCT1xt8A"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/a-requiem-for-the-big-ten-championship-game/",
+      "title_cn": "十大联盟冠军赛的最后一曲挽歌",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-03",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-3.50.27-PM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/information-sciences-and-technology/story/alumnus-renews-matching-scholarship-program-college-ist",
+      "title_cn": "校友续捐匹配奖学金，信息科技学院募款翻倍",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-03",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/ist_frank-igwe-commencement.jpg?h=9332844a&amp;itok=eSqdVATF"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/ag-extension-team-receives-35m-study-organic-beekeeping-honey",
+      "title_cn": "宾州州立团队获350万美元研究有机养蜂",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-03",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/honeybeeheader.png?h=0648d2d5&amp;itok=HyBURLZ8"
     }
   ],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
