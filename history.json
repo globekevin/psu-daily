@@ -8187,9 +8187,57 @@
       "source": "Penn State News",
       "date": "2026-12-03",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/honeybeeheader.png?h=0648d2d5&amp;itok=HyBURLZ8"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/commagency-student-work-earns-three-different-honors",
+      "title_cn": "学生社媒创意摘得全国三项大奖",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-04",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/commagency-sportshall.png?h=13d017d5&amp;itok=3fRxQvMI"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/our-gift-song-invites-central-pennsylvania-holiday-concert-joy",
+      "title_cn": "三支合唱团以歌声赠礼，邀社区共度佳节",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-04",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/775e410c-d580-4808-91e7-a862734abb73.jpg?h=bcf1ddb6&amp;itok=3O4czmDh"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/lets-hear-we-are-these-penn-staters-nov-19",
+      "title_cn": "二十四位宾州州立人获“我们同在”表彰",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-04",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/01/psustock-mascot-2024-3.jpg?h=6d86927c&amp;itok=mzBRjySY"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/the-importance-of-penn-state-football-recruiting-with-the-6-hour-radius/",
+      "title_cn": "坎贝尔布局六小时招募圈，宾州州大橄榄球锁定区域人才",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-04",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/Screenshot-2026-11-14-at-11.51.17-PM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/story/sending-special-we-are-shoutout-our-transformation-workstream-initiative-owners",
+      "title_cn": "宾州州立校长致谢百余名教职员推动转型",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-04",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/nittanylion-2026-psu-university-park-0719-large.jpg?h=e37d1c50&amp;itok=5Rn7r8vn"
+    },
+    {
+      "url": "https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot",
+      "title_cn": "三名在职学生让机器人听懂人话",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-04",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/robot-1800px.png?h=d08f423e&amp;itok=rw6d7U_W"
     }
   ],
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
