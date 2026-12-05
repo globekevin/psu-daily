@@ -8235,9 +8235,57 @@
       "source": "Penn State News",
       "date": "2026-12-04",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/robot-1800px.png?h=d08f423e&amp;itok=rw6d7U_W"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/hard-working-students-story-comes-full-circle-bellisario",
+      "title_cn": "从球场偶遇到毕业典礼：一名新闻学子的四年逆袭",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-05",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/siroty-newsstory.jpeg?h=9925eb68&amp;itok=WxwHIt2r"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-entertainment/story/gospel-legend-fred-hammond-headline-dr-martin-luther-king-jr-tribute",
+      "title_cn": "福音传奇哈蒙德领衔马丁·路德·金纪念音乐会",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-05",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/fred-hammond.jpg?h=3d46a77d&amp;itok=I4dxqnYG"
+    },
+    {
+      "url": "https://www.psu.edu/news/eberly-college-science/story/preparing-students-be-socially-responsible-healthcare-professionals",
+      "title_cn": "沉浸式社区体验淬炼医者仁心",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-05",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/help_sunshinehouse_lr.jpg?h=08b866d1&amp;itok=g2suxbsv"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/college-football-is-getting-soft-psu-should-always-play-the-damn-game/",
+      "title_cn": "大学橄榄球变软了？宾州州立理应每场必战",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-05",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/09/DSC01141-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/faculty-and-staff/story/promotion-and-tenure-modernization-moves-implementation",
+      "title_cn": "宾州州立大学晋升终身教职改革进入实施阶段",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-05",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/08/2023-psu-universitypark-nittanylion.jpg?h=7097d234&amp;itok=DhDG2-5I"
+    },
+    {
+      "url": "https://www.psu.edu/news/academics/story/greater-allegheny-celebrates-student-research-fall-2026-conference",
+      "title_cn": "宾州州立大学大阿勒格尼分校举办秋季科研大会，表彰学生创新成果",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-05",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/ga_fall-research-conference.jpg?h=4abb3389&amp;itok=kOGnrr1y"
     }
   ],
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
