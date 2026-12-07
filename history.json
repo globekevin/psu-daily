@@ -8331,9 +8331,56 @@
       "source": "Penn State News",
       "date": "2026-12-05",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/brynn-stanton-300-dpi.png?h=2af896ba&amp;itok=5Y9nNoYT"
+    },
+    {
+      "url": "https://www.psu.edu/news/liberal-arts/story/student-uses-filmmaking-skills-share-stories-culture-and-community",
+      "title_cn": "镜头记录文化根脉 宾州州立学生用影像传承非裔故事",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-06",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/_k3_9065.jpg?h=e4b2e767&amp;itok=dOdt45d3"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/qa-why-do-holiday-songs-get-stuck-our-heads",
+      "title_cn": "节日旋律为何挥之不去？音乐教授解码“耳虫”现象",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-06",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/gettyimages-1347717636.jpg?h=749f9358&amp;itok=aohkrq0k"
+    },
+    {
+      "url": "https://www.psu.edu/news/smeal-college-business/story/penn-state-smeals-alexey-zhdanov-named-inaugural-woolridge-professor",
+      "title_cn": "校友捐赠千万设教席，首位获聘者揭晓",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-06",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/smeal-alexey-zhdanov.jpg?h=0301464a&amp;itok=5A0n3bfX"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/89-penn-state-wrestling-dominates-lehigh/",
+      "title_cn": "宾州州立摔跤队力克莱海伊，连胜纪录延续至89场",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-06",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2025/11/IMG_6533.jpeg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/leadership-insights-karen-kim-shares-how-one-familys-generosity-led-unexpected",
+      "title_cn": "一块巧克力铺就的医学之路",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-06",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/FAC-JP-022820-hospital-sign-1COMP-scaled.jpeg?h=7f555536&amp;itok=-8_EUMey"
+    },
+    {
+      "url": "https://www.psu.edu/news/liberal-arts/story/qa-are-humans-or-ai-better-creative-partners",
+      "title_cn": "人机搭档产量高，人类合作更富创意",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-06"
     }
   ],
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
