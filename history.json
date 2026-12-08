@@ -8378,9 +8378,57 @@
       "category": "科研成果",
       "source": "Penn State News",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/bellisario-college-ad-pr-network-board-honors-three",
+      "title_cn": "三位广告公关翘楚获颁校友奖",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-08",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/adprwinners-fall2026.jpeg?h=1df6a277&amp;itok=eoPu3tXV"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/stuckeman-school-exhibition-explores-hidden-environments-architecture",
+      "title_cn": "建筑之下：探寻看不见的空间秩序",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-08",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/subarch_psnews.jpg?h=53e75741&amp;itok=ijnYR5ZY"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/milford-and-lenora-hanna-create-graduate-fellowship-ag-and-bio",
+      "title_cn": "农场少年回馈母校，设研究生奖学金",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-08",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/img_1104.jpeg?h=0ea99fd4&amp;itok=v2L3Xrxv"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/key-penn-state-player-declaring-for-nfl-draft/",
+      "title_cn": "宾州州立主力近端锋弃碗赛 瞄准NFL选秀",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-08",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/10/DSC09869-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/nominations-sought-2027-presidents-award-excellence-academic-integration",
+      "title_cn": "宾州州立大学启动2027年度总统学术融合奖提名",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-08",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/09/old-main-sept-2026.jpg?h=ba8948af&amp;itok=JhvPR75E"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/flood-patterns-are-changing-water-monitoring-gauges-may-miss-warning-signs",
+      "title_cn": "洪水预警失灵：监测水尺漏掉全球风险信号",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-08",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/chaopeng-shen-headshot-resized.jpg?h=84071268&amp;itok=HghNI7MJ"
     }
   ],
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
