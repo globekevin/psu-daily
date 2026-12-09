@@ -8426,9 +8426,57 @@
       "source": "Penn State News",
       "date": "2026-12-08",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/chaopeng-shen-headshot-resized.jpg?h=84071268&amp;itok=HghNI7MJ"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/family-friends-endow-john-sanchez-memorial-scholarship",
+      "title_cn": "亲友捐资设奖学金，延续桑切斯育人遗志",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-09",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/03/johnsanzhez-portrait.jpg?h=541a9803&amp;itok=nrcoPl6o"
+    },
+    {
+      "url": "https://www.psu.edu/news/schreyer-honors-college/story/martinson-gift-creates-pathways-second-and-third-year-schreyer",
+      "title_cn": "慈善家捐资设奖，助力荣誉学院学子腾飞",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-09",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2024/01/schreyer-plaque-outdoors.jpg?h=e9e05f74&amp;itok=U3YB-ahR"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/healds-honor-friends-memory-undergraduate-research-apprenticeship",
+      "title_cn": "挚友遗志化研究薪火 宾州州立设本科生学徒基金",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-09",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/oconnor2_4x3.jpg?h=a68e340e&amp;itok=eeVK33Gu"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-basketball-big-red-too-hot-for-the-nittany-lions/",
+      "title_cn": "内布拉斯加火力全开，宾州州立主场失守",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-09",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Nebraska2-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/chelsey-walls-named-interim-director-penn-state-chaiken-center",
+      "title_cn": "沃尔斯出任宾州州立大学柴肯中心临时主任",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-09",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/chelsey-walls-1200x900.png?h=5fb83070&amp;itok=09VJz_MQ"
+    },
+    {
+      "url": "https://www.psu.edu/news/nese-college-nursing/story/center-geriatric-nursing-excellence-announces-spring-2027-seminar-series",
+      "title_cn": "宾州州立大学老年护理卓越中心将举办春季研讨会",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-09",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/screenshot-2026-09-08-at-2.48.59-pm.png?h=e063a522&amp;itok=xne98mRH"
     }
   ],
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
