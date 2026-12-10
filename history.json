@@ -8474,9 +8474,57 @@
       "source": "Penn State News",
       "date": "2026-12-09",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/screenshot-2026-09-08-at-2.48.59-pm.png?h=e063a522&amp;itok=xne98mRH"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/consumers-oblivious-being-targeted-find-online-ads-helpful",
+      "title_cn": "精准广告虽贴心，透明提示反添忧",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-10",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/ads-with-explanation.png?h=6eb229a4&amp;itok=7lgWdIw3"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/penn-state-well-represented-broadway-stages-holiday-season",
+      "title_cn": "宾州州立校友点亮百老汇假日舞台",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-10",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/sweet-charity_46.jpg?h=8d8cf7cd&amp;itok=3MCP941v"
+    },
+    {
+      "url": "https://www.psu.edu/news/development-and-alumni-relations/story/givingtuesday-alumni-association-invites-gifts-create",
+      "title_cn": "校友会吁捐赠延续母校情缘",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-10",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/26-givingtuesday-psn-3_jpeg.jpg?h=d048d717&amp;itok=KSE_t4Fz"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-lands-commitment-from-in-state-db-mekhi-paschall/",
+      "title_cn": "宾州州立大学锁定州内三星防守后卫帕斯卡尔",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-10",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/4D4A7339-9C20-4DF5-B60B-3F4866DCCAEB.jpeg"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/save-date-penn-state-ai-week-take-place-march-15-19",
+      "title_cn": "宾州州立大学将于三月举办人工智能周",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-10",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/aiw-4x3-image-v2-1.jpg?h=84071268&amp;itok=VVfspwHX"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds",
+      "title_cn": "研究揭示传粉昆虫关乎全球九成作物",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-10",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/pollinatorsheader.png?h=6eb229a4&amp;itok=PCktJ8l0"
     }
   ],
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
