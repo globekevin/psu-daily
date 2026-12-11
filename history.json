@@ -8522,9 +8522,57 @@
       "source": "Penn State News",
       "date": "2026-12-10",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/pollinatorsheader.png?h=6eb229a4&amp;itok=PCktJ8l0"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/bellisario-college-penn-state-mourn-death-alumnus-jon",
+      "title_cn": "拳台内外笔耕五十载，萨拉切诺辞世",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-11",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/jonsaraceno-goodheadshot.jpeg?h=fd44f2c1&amp;itok=Wmymy9WM"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/sending-we-are-these-penn-staters-dec-10",
+      "title_cn": "宾州州立大学表彰二十一位“我们同心”人物",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-11",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/01/psustock-mascot-2024-2.jpg?h=6d86927c&amp;itok=TEoqlFk8"
+    },
+    {
+      "url": "https://www.psu.edu/news/smeal-college-business/story/sachin-and-julie-aggarwal-launch-smeals-nittany-lion-fund-excellence",
+      "title_cn": "校友夫妇捐资永续基金，延续华尔街梦想",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-11",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/smeal-sachin-and-julie-aggarwal.jpg?h=b1c44be6&amp;itok=4ZA95EQX"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/fetterolf-stops-40-as-penn-state-ends-nine-game-winless-streak/",
+      "title_cn": "费特罗夫四十扑救，宾州州立冰球终结九场不胜",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-11",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/RyderFetterolf.webp"
+    },
+    {
+      "url": "https://www.psu.edu/news/human-resources/story/penn-state-modernthink-progress-penn-state-it-working-through-change",
+      "title_cn": "宾州州立大学IT部门以沟通改革回应员工调查",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-11",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/img_6232.jpeg?h=18c4f52d&amp;itok=tTs8tqWy"
+    },
+    {
+      "url": "https://www.psu.edu/news/berks/story/penn-state-berks-senior-spotlight-bianca-witaszek-student-marshal",
+      "title_cn": "从果蝇实验到医学院：一位毕业生的科研之路",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-11",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/bianca-witaszek-senior-spotlight-fa26.jpg?h=0e0946e3&amp;itok=XyTcN6-B"
     }
   ],
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
