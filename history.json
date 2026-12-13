@@ -8618,9 +8618,56 @@
       "source": "Penn State News",
       "date": "2026-12-12",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/getty-peterhermesfurian.png?h=8a7e445e&amp;itok=3fbXkYLO"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/faculty-member-addresses-artificial-intelligence",
+      "title_cn": "她教学生读懂人工智能，也追问人机关系真相",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-13",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/shoenbergerheather.jpg?h=6eb229a4&amp;itok=x5ghGvxp"
+    },
+    {
+      "url": "https://www.psu.edu/news/altoona/story/fall-2026-issue-hard-freight-literary-arts-magazine-available-online",
+      "title_cn": "宾州州立阿尔图纳校区文学杂志秋季刊上线",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-13",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/a-legacy-stitched-in-pink.jpg?h=6eb229a4&amp;itok=uyh2VsbO"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/golik-reveals-his-2026-heisman-trophy-ballot/",
+      "title_cn": "海斯曼奖投票揭晓：俄亥俄州立外接手折桂",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-13",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2025/11/LS0A8965-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/trustees-approve-sale-penn-state-fayette-mont-alto-and-new-kensington-campus",
+      "title_cn": "宾州州立大学 trustees 批准三处校园资产出售",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.psu.edu/news/schuylkill/story/faculty-research-series-explores-history-carpatho-rusyn-shepherd-carolers",
+      "title_cn": "两位教授追踪山地牧歌吟唱者的百年足迹",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-13",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/penn-state-schuylkill-aurand-andel.jpg?h=baa67f36&amp;itok=uydCm84_"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/things-do-penn-state-dec-10-31",
+      "title_cn": "冬日灯光点亮校园 演出展览共迎岁末",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-13",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/winters-glow-at-the-arboretum.png?h=d1c70903&amp;itok=I8P_oyo0"
     }
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
