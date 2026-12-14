@@ -8665,9 +8665,57 @@
       "source": "Penn State News",
       "date": "2026-12-13",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/winters-glow-at-the-arboretum.png?h=d1c70903&amp;itok=I8P_oyo0"
+    },
+    {
+      "url": "https://www.psu.edu/news/university-libraries/story/new-libraries-exhibition-interprets-history-material-culture-through",
+      "title_cn": "书籍艺术展重释历史与物质文化",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-14",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/complementary_elements_exhibit_0.jpg?h=1e68ecc2&amp;itok=aOzaPWGl"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/what-just-happened-kennedy-martin-happened-and-penn-state-volleyball-can-beat-anybody/",
+      "title_cn": "马丁力挽狂澜，宾州州立女排掀翻不败内布拉斯加",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-14",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Kennedy-Martin.webp"
+    },
+    {
+      "url": "https://www.psu.edu/news/human-resources/story/penn-state-modernthink-progress-eberly-college-science-staff-collaboration",
+      "title_cn": "员工发声促变革 理学院推多项举措",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-14",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/cookies-and-crafts-1.jpg?h=ab838e0e&amp;itok=UvSs6lMG"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/fuel-management-milestone-supports-future-penn-states-breazeale-reactor",
+      "title_cn": "宾州州立反应堆完成燃料返还 续航科研使命",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-14",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/fuelship_2026.jpg?h=58c8a5e7&amp;itok=iN6bv7ex"
+    },
+    {
+      "url": "https://www.psu.edu/news/altoona/story/penn-state-altoona-faculty-discuss-carrie-series-horror-joy-podcast",
+      "title_cn": "播客收官谈《魔女嘉莉》新编",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-14",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2024/10/horror-joy-with-background-4x3.jpg?h=773c9735&amp;itok=h4a_ovYY"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-volleyball-nittany-lions-upset-no-1-nebraska-to-advance-to-final-four/",
+      "title_cn": "宾州州立女排逆转头号种子内布拉斯加，挺进四强",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-14",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/PSUNEBVB-scaled.jpg"
     }
   ],
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
