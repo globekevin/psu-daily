@@ -8713,9 +8713,57 @@
       "source": "Nittany Sports Now",
       "date": "2026-12-14",
       "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/PSUNEBVB-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/student-run-commagency-adds-public-relations-services-seeks",
+      "title_cn": "学生创意机构增设公关服务，招募春季客户",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-15",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/commagency-group-photo-fall-2026-1.jpg?h=3751da6c&amp;itok=6fmlEE-W"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/college-arts-and-architecture-names-fall-2026-student-marshal",
+      "title_cn": "宾州州立大学艺术学院表彰秋季毕业典礼学生代表",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-15",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/lin-student-marshall-fall-26.jpg?h=677c281b&amp;itok=_5phEnq9"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-transfer-portal-tracker-everybody-nittany-lion-heading-out/",
+      "title_cn": "转学门户未开，多名尼塔尼雄狮已决意离队",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-15",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Transfer-Portal-Tracker.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/human-resources/story/penn-state-modernthink-progress-finance-and-business-action",
+      "title_cn": "宾州州立财务部门以行动回应员工心声",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-15",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/screenshot-2026-12-11-at-12.41.55-am.png?h=1765a3dc&amp;itok=n7FLNrB_"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/heat-plus-high-humidity-may-have-negative-health-impacts-bumble-bees",
+      "title_cn": "热浪遇上高湿，熊蜂 colony 告急",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-15",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/beehumidityheader.png?h=6eb229a4&amp;itok=gm9yd14W"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/how-public-relations-class-learned-pitch-and-rediscovered",
+      "title_cn": "公关课学生为图书馆支招，重拾阅读乐趣",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-15",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/reading-victoriapugh.jpeg?h=67bb9cfd&amp;itok=kO1Qp3um"
     }
   ],
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
