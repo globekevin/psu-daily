@@ -8761,9 +8761,57 @@
       "source": "Penn State News",
       "date": "2026-12-15",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/reading-victoriapugh.jpeg?h=67bb9cfd&amp;itok=kO1Qp3um"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/architecture-student-completes-tokyo-internship-thanks-career",
+      "title_cn": "建筑学子东京实习梦圆，职业基金助力海外历练",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-16",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/tavia_mitchell.jpg?h=3666c858&amp;itok=Jav0FXNH"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-pitt-reportedly-finalizing-four-game-football-series-starting-in-2029/",
+      "title_cn": "百年宿敌有望重启对决",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-16",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-4.13.06-PM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/faculty-and-staff/story/applications-currently-sought-2027-28-administrative-fellows-program",
+      "title_cn": "宾州州立大学公开招募行政研修项目申请者",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-16",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/09/old-main-golden-hour_3.jpg?h=d8d90ae1&amp;itok=7HYhFdhJ"
+    },
+    {
+      "url": "https://www.psu.edu/news/engineering/story/new-grant-fund-biosensor-could-track-hiv-biomarkers-treatment-response",
+      "title_cn": "新拨款助力生物传感器追踪艾滋病毒治疗",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-16",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/260333-psn-dipanjan-pan.jpg?h=19ad3fdd&amp;itok=oG7dGqXa"
+    },
+    {
+      "url": "https://www.psu.edu/news/university-libraries/story/penn-states-2026-top-leisure-reading-viewing-titles-university-libraries",
+      "title_cn": "寒假书单影单出炉，图书馆陪你充电",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-16",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/2026topulibsleisuretitles.jpg?h=e9669ffa&amp;itok=4QfI3c4Y"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/chase-sowell-hopes-to-play-in-music-city-bowl-despite-foot-injury/",
+      "title_cn": "脚伤未愈，宾州州立头号外接手仍盼出战音乐城碗",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-16",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/10/DSC09664-scaled.jpg"
     }
   ],
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
