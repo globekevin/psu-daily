@@ -8856,9 +8856,57 @@
       "source": "Penn State News",
       "date": "2026-12-16",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/aedes-aegypti.jpg?h=88a2cfaa&amp;itok=LW7juGyS"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/lets-hear-we-are-these-penn-staters-dec-17",
+      "title_cn": "二十位宾州州立人获全校致谢",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-17",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/01/psustock-mascot-2024-3.jpg?h=6d86927c&amp;itok=mzBRjySY"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/new-musical-tyrants-continues-its-run-pre-and-post-show-events",
+      "title_cn": "宾州州立新音乐剧《暴君》加演，映前映后活动登场",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-17",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/tyrants-4.jpg?h=6e56a5e2&amp;itok=dsk52yCE"
+    },
+    {
+      "url": "https://www.psu.edu/news/development-and-alumni-relations/story/penn-staters-give-more-157-million-givingtuesday-2026",
+      "title_cn": "宾州州立人慷慨解囊，单日募款破157万美元",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-17",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/gt27-pressrelease-image-end.png?h=d6fe4d7f&amp;itok=oT7jUlTC"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-volleyball-falls-to-louisville-in-national-semifinal-3-0/",
+      "title_cn": "路易斯维尔横扫宾州州立，九冠梦碎半决赛",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-17",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/PSULU3-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/faculty-and-staff/story/meet-logan-harvey-schreyer-institute-instructional-consultant-and-faculty",
+      "title_cn": "从高中教师到教学顾问：哈维的成长之路",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-17",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/logan-harvey-photo.jpg?h=6310ec74&amp;itok=V5nGtnDD"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/lost-environmental-protections-associated-societal-costs-researchers-report",
+      "title_cn": "研究警告：环境法规松绑将转嫁社会成本",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-17",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/53086715029_65eab20c59_k.jpg?h=a1e1a043&amp;itok=IDxuhZNd"
     }
   ],
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
