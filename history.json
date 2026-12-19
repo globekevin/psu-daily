@@ -8904,9 +8904,57 @@
       "source": "Penn State News",
       "date": "2026-12-17",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/53086715029_65eab20c59_k.jpg?h=a1e1a043&amp;itok=IDxuhZNd"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/commagency-student-work-earns-three-different-honors",
+      "title_cn": "学生社媒作品全国大赛摘三奖",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-18",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/commagency-sportshall.png?h=13d017d5&amp;itok=3fRxQvMI"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/college-arts-and-architecture-holiday-card-designed-graphic-design",
+      "title_cn": "宾州州立学生设计学院节日贺卡",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-18",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/holiday-card-2026.jpg?h=31772118&amp;itok=C02wYT26"
+    },
+    {
+      "url": "https://www.psu.edu/news/brandywine/story/rosenbergs-invest-175000-future-social-impact-penn-state-brandywine",
+      "title_cn": "罗森伯格夫妇再捐巨款培育社会领袖",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-18",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/david-and-margie-rosenberg-2.jpg?h=69234550&amp;itok=bCT1xt8A"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/what-asher-cunningham-gives-penn-state-with-rocco-welsh-out/",
+      "title_cn": "宾州州立摔跤队新星顶替伤缺主力",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-18",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/AsherCunningham.webp"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/2026-highlights-demonstrating-commitment-community-health",
+      "title_cn": "宾州州立大学以科研守护社区健康",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-18",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/behura-lab.png?h=ebbb631f&amp;itok=Rl4jkc7s"
+    },
+    {
+      "url": "https://www.psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete",
+      "title_cn": "宾州州立六学者获材料创新奖",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-18",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/untitled-design.png?h=6eb229a4&amp;itok=9r6dZh-v"
     }
   ],
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
