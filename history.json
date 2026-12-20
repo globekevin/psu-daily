@@ -8952,9 +8952,57 @@
       "source": "Penn State News",
       "date": "2026-12-18",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/untitled-design.png?h=6eb229a4&amp;itok=9r6dZh-v"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/hard-working-students-story-comes-full-circle-bellisario",
+      "title_cn": "从球场偶遇到毕业典礼：一名传播学院毕业生的故事",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-19",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/siroty-newsstory.jpeg?h=9925eb68&amp;itok=WxwHIt2r"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-entertainment/story/gospel-legend-fred-hammond-headline-dr-martin-luther-king-jr-tribute",
+      "title_cn": "福音传奇哈蒙德领衔马丁·路德·金纪念音乐会",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-19",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/most-new-hammond.jpg?h=63e300f9&amp;itok=S2bI08f8"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/lets-hear-we-are-these-penn-staters-nov-19",
+      "title_cn": "宾州州立表彰二十四位默默奉献的校园守护者",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-19",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/01/psustock-mascot-2024-3.jpg?h=6d86927c&amp;itok=mzBRjySY"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/potential-penn-state-qb-target-kealii-ah-yat-entering-transfer-portal/",
+      "title_cn": "宾州州立瞄准转学门户四分卫，首发之争悬念陡增",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-19",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/09/DSC07004-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/2026-highlights-creating-opportunities-build-community-find-belonging",
+      "title_cn": "宾州州立大学2026年以归属感凝聚校园",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-19",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/min_9934.jpg?h=9fc51d45&amp;itok=WiIqjrI9"
+    },
+    {
+      "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/department-energy-awards-penn-state-mining-program-5-million",
+      "title_cn": "能源部拨款五百万 宾州州立扩采矿人才",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-19",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/news-lead.jpg?h=84071268&amp;itok=ei22k9qG"
     }
   ],
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
