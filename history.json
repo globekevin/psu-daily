@@ -9000,9 +9000,57 @@
       "source": "Penn State News",
       "date": "2026-12-19",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/news-lead.jpg?h=84071268&amp;itok=ei22k9qG"
+    },
+    {
+      "url": "https://www.psu.edu/news/university-libraries/story/fall-2026-student-technology-advisory-reps-named-two-founding-members",
+      "title_cn": "十六名学生获任技术顾问，两位创始成员即将毕业",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-20",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/image4.png?h=6eb229a4&amp;itok=AF8rycbV"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/fourth-year-graphic-design-students-showcase-cumulative-work-exhibition",
+      "title_cn": "宾州州立设计生办展揭幕幕后熬夜创作",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-20",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/allnite_psnews.jpg?h=b78320da&amp;itok=BJ4i79V6"
+    },
+    {
+      "url": "https://www.psu.edu/news/eberly-college-science/story/preparing-students-be-socially-responsible-healthcare-professionals",
+      "title_cn": "走出课堂，医学生走进费城社区",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-20",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/help_sunshinehouse_lr.jpg?h=08b866d1&amp;itok=g2suxbsv"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/93-pierce-and-duke-deliver-back-to-back-pins-in-win-over-binghamton/",
+      "title_cn": "宾州州立摔跤双星连续压制对手，豪取93连胜",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-20",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/03/IMG_9245.webp"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/2026-highlights-upholding-penn-states-land-grant-mission-across-state",
+      "title_cn": "宾州州立大学2026年坚守赠地使命惠及全州",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-20",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/05/happy-shavers-50th_0.jpg?h=c1cd3954&amp;itok=ed--bW8R"
+    },
+    {
+      "url": "https://www.psu.edu/news/scranton/story/scranton-nursing-presents-simulation-research-national-conference",
+      "title_cn": "宾州州立斯克兰顿护理教授全国大会首秀模拟教学研究",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-20",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/khalid-nln.-sized-for-newsjpg_0.jpg?h=e8016dba&amp;itok=SvWahi6O"
     }
   ],
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
