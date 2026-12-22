@@ -9048,9 +9048,57 @@
       "source": "Penn State News",
       "date": "2026-12-20",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/khalid-nln.-sized-for-newsjpg_0.jpg?h=e8016dba&amp;itok=SvWahi6O"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/prison-journalism-project-receives-library-congress",
+      "title_cn": "宾州州立教授狱中新闻项目获国会图书馆奖",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-21",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/shaheen_pasha_locaward_bellisario.jpg?h=69ac71c8&amp;itok=lMcGyohi"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/year-penn-state-impact-what-we-achieved-together-2026",
+      "title_cn": "宾州州立大学2026年成就回顾：百万学位与创纪录科研投入",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-21",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/thankyou-26-forpsn.jpg?h=84071268&amp;itok=MFw1sGaK"
+    },
+    {
+      "url": "https://www.psu.edu/news/eberly-college-science/story/alumnas-gift-supports-summer-undergraduate-research-experiences",
+      "title_cn": "校友捐赠助力本科生暑期科研",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-21",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/dsc_3681lr.jpg?h=84071268&amp;itok=GQA6QK3a"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/golik-why-joe-paterno-still-matters-100-years-after-his-birth/",
+      "title_cn": "百年诞辰之际，帕特诺为何仍被铭记",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-21",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-8.50.56-AM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/2026-highlights-advancing-impactful-interdisciplinary-research-knowledge",
+      "title_cn": "宾州州立大学2026年科研与知识创新成果丰硕",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-21",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/08/ctsi_team_isc_web.jpg?h=b84fab70&amp;itok=GZG1M9Z3"
+    },
+    {
+      "url": "https://www.psu.edu/news/engineering/story/american-nuclear-society-names-penn-state-faculty-40-under-40-list",
+      "title_cn": "宾州州立教授入选核学会青年英才榜",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-21",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/6356270e-f44b-45dc-a61d-5a83dfe92db2.jpg?h=56227013&amp;itok=7QrwD_Eo"
     }
   ],
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
