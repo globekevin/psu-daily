@@ -9096,9 +9096,57 @@
       "source": "Penn State News",
       "date": "2026-12-21",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/6356270e-f44b-45dc-a61d-5a83dfe92db2.jpg?h=56227013&amp;itok=7QrwD_Eo"
+    },
+    {
+      "url": "https://www.psu.edu/news/liberal-arts/story/student-uses-filmmaking-skills-share-stories-culture-and-community",
+      "title_cn": "镜头为笔，他让非裔故事被看见",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-22",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/_k3_9065.jpg?h=e4b2e767&amp;itok=dOdt45d3"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/architecture-professors-work-part-group-exhibition-asheville",
+      "title_cn": "编织发丝入建筑，非裔发型登上艺术展台",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-22",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/cfcv.jpg?h=b78320da&amp;itok=vBRwMJZ2"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/milford-and-lenora-hanna-create-graduate-fellowship-ag-and-bio",
+      "title_cn": "农场少年捐资设奖学金反哺母校",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-22",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/img_1104.jpeg?h=0ea99fd4&amp;itok=v2L3Xrxv"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-shooting-goes-cold-as-st-joseph-collects-victory-in-hershey/",
+      "title_cn": "宾州州立寒夜失准，圣约瑟夫赫希城奏凯",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-22",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/SJ-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/shannon-harvey-assistant-vice-president-office-board-trustees-retire",
+      "title_cn": "宾州州立大学董事会办公室助理副校长将于五月退休",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-22",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/shannon-harvey-4-3.jpg?h=c4336d4b&amp;itok=x1K8MiE3"
+    },
+    {
+      "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/crystalline-film-may-help-improve-energy-efficient-computing",
+      "title_cn": "新型晶体薄膜有望大幅降低数据转换能耗",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-22",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/venkat-story-news-hero.jpg?h=84071268&amp;itok=ffTbRLWC"
     }
   ],
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
