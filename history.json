@@ -9144,9 +9144,57 @@
       "source": "Penn State News",
       "date": "2026-12-22",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/venkat-story-news-hero.jpg?h=84071268&amp;itok=ffTbRLWC"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/family-friends-endow-john-sanchez-memorial-scholarship",
+      "title_cn": "师生捐资设纪念奖学金 延续桑切斯育人遗志",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-23",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/03/johnsanzhez-portrait.jpg?h=541a9803&amp;itok=nrcoPl6o"
+    },
+    {
+      "url": "https://www.psu.edu/news/schreyer-honors-college/story/martinson-gift-creates-pathways-second-and-third-year-schreyer",
+      "title_cn": "四百万捐赠为荣誉学者铺路",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-23",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2024/01/schreyer-plaque-outdoors.jpg?h=e9e05f74&amp;itok=U3YB-ahR"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/healds-honor-friends-memory-undergraduate-research-apprenticeship",
+      "title_cn": "希尔德夫妇设研究学徒基金纪念挚友",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-23",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/oconnor2_4x3.jpg?h=a68e340e&amp;itok=eeVK33Gu"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/key-penn-state-player-entering-transfer-portal/",
+      "title_cn": "宾州州立 offensive lineman 库辛斯转学离队",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-23",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/10/DSC02837-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/2026-highlights-helping-students-succeed-through-transformative-experiences",
+      "title_cn": "课堂之外，宾州州立让学生在实践中成长",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-23",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/05/schuylkill-nursing-group.jpg?h=84071268&amp;itok=4sS9Nt9l"
+    },
+    {
+      "url": "https://www.psu.edu/news/information-sciences-and-technology/story/beliefs-versus-behavior-study-reveals-how-students-0",
+      "title_cn": "明知违规仍用AI写作，学生自有一套说辞",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-23",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/psn-photo-template_1.jpg?h=19ad3fdd&amp;itok=DJrGU0tN"
     }
   ],
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
