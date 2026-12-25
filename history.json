@@ -9192,9 +9192,57 @@
       "source": "Penn State News",
       "date": "2026-12-23",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/psn-photo-template_1.jpg?h=19ad3fdd&amp;itok=DJrGU0tN"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/consumers-oblivious-being-targeted-find-online-ads-helpful",
+      "title_cn": "精准广告讨喜，透明提示反添忧",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-24",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/ads-with-explanation.png?h=6eb229a4&amp;itok=7lgWdIw3"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/penn-state-well-represented-broadway-stages-holiday-season",
+      "title_cn": "宾州州立校友点亮百老汇假日舞台",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-24",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/sweet-charity_46.jpg?h=8d8cf7cd&amp;itok=3MCP941v"
+    },
+    {
+      "url": "https://www.psu.edu/news/smeal-college-business/story/penn-state-smeals-alexey-zhdanov-named-inaugural-woolridge-professor",
+      "title_cn": "宾州州立大学设立首个金融教席，扎达诺夫获聘",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-24",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/smeal-alexey-zhdanov.jpg?h=0301464a&amp;itok=5A0n3bfX"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/golik-losing-cooper-cousins-doesnt-add-up-for-penn-state/",
+      "title_cn": "宾州州立锋线主力转学离队引质疑",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-24",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/10/10-2-2026-Penn-State-@-Northweastern-9425-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/administration/story/watch-one-million-degrees-one-million-achievements",
+      "title_cn": "百万学位铸就百万成就",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-24",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/1m-neeli-4-3-pstv3-1.jpg?h=08b866d1&amp;itok=ui2L_wdk"
+    },
+    {
+      "url": "https://www.psu.edu/news/agricultural-sciences/story/infection-common-parasite-may-affect-bees-survival-climate-warms",
+      "title_cn": "寄生虫让蜜蜂更怕热",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-24",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/beesandheatheader.png?h=6eb229a4&amp;itok=HxOJNcKN"
     }
   ],
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
