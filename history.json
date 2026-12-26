@@ -9240,9 +9240,57 @@
       "source": "Penn State News",
       "date": "2026-12-24",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/beesandheatheader.png?h=6eb229a4&amp;itok=HxOJNcKN"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/bellisario-college-ad-pr-network-board-honors-three",
+      "title_cn": "Bellisario College Ad/PR Network Board honors three standout",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-25",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/11/adprwinners-fall2026.jpeg?h=1df6a277&amp;itok=eoPu3tXV"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/sending-we-are-these-penn-staters-dec-10",
+      "title_cn": "Sending a 'We Are! to these Penn Staters — Dec. 10",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-25",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/01/psustock-mascot-2024-2.jpg?h=6d86927c&amp;itok=TEoqlFk8"
+    },
+    {
+      "url": "https://www.psu.edu/news/smeal-college-business/story/sachin-and-julie-aggarwal-launch-smeals-nittany-lion-fund-excellence",
+      "title_cn": "Sachin and Julie Aggarwal launch Smeal’s Nittany Lion Fund E",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-25",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/smeal-sachin-and-julie-aggarwal.jpg?h=b1c44be6&amp;itok=4ZA95EQX"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/could-levi-haines-help-penn-state-crown-a-record-six-ncaa-champions/",
+      "title_cn": "Could Levi Haines Help Penn State Crown a Record Six NCAA Ch",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-25",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2024/03/D25B9B5F-3E42-4214-B76F-9EDFD6445689.jpeg"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/glp-1-use-linked-lower-risk-cardiovascular-risk-among-adults-liver-disease",
+      "title_cn": "GLP-1 use linked to lower cardiovascular risk among adults w",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-25",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/gettyimages-peter-hansen.png?h=30ba5bb5&amp;itok=GdpfMGKX"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/stuckeman-school-exhibition-explores-hidden-environments-architecture",
+      "title_cn": "Stuckeman School exhibition explores the hidden environments",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-25",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/subarch_psnews.jpg?h=53e75741&amp;itok=ijnYR5ZY"
     }
   ],
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
