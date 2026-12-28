@@ -9336,9 +9336,56 @@
       "source": "Nittany Sports Now",
       "date": "2026-12-26",
       "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/10/DSC00414-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/alumni-association/story/podcast-features-penn-state-alum-and-celebrity-haircolor-artist-marco",
+      "title_cn": "Podcast features Penn State alum and celebrity haircolor art",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-27",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/marco-pelusi-newswire.jpg?h=49ab6177&amp;itok=HZ_-CQuc"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/former-penn-state-qb-drew-allar-scores-td-on-1st-nfl-drive/",
+      "title_cn": "Former Penn State QB Drew Allar Scores TD on 1st NFL Drive",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-27",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/IMG_6074-scaled.jpeg"
+    },
+    {
+      "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/satellite-images-illustrate-arctic-river-patterns-amid-melting-sea",
+      "title_cn": "Satellite images illustrate Arctic river patterns amid melti",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-27",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/nasa-kolyma.jpg?h=67eabc4d&amp;itok=tQ0smUGI"
+    },
+    {
+      "url": "https://www.psu.edu/news/altoona/story/penn-state-altoona-offer-spring-dance-classes-adults",
+      "title_cn": "Penn State Altoona to offer spring dance classes for adults",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-27",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/09/fall-25-fposter_.jpg?h=84071268&amp;itok=fBIWqXUU"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/psus-57-0-win-over-duke-makes-the-case-for-oklahoma-state/",
+      "title_cn": "PSU’s 57-0 Win Over Duke Makes the Case for Oklahoma State",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.psu.edu/news/world-campus/story/building-safeguards-ai",
+      "title_cn": "Building safeguards for AI",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-27",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/26-wc-249298_extcomm-_apurv_gaurav_2000x1500.jpg?h=84071268&amp;itok=YaH_aJzN"
     }
   ],
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
