@@ -9383,9 +9383,57 @@
       "source": "Penn State News",
       "date": "2026-12-27",
       "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/26-wc-249298_extcomm-_apurv_gaurav_2000x1500.jpg?h=84071268&amp;itok=YaH_aJzN"
+    },
+    {
+      "url": "https://www.psu.edu/news/altoona/story/fall-2026-issue-hard-freight-literary-arts-magazine-available-online",
+      "title_cn": "Fall 2026 issue of ‘Hard Freight’ literary arts magazine ava",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-29",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/a-legacy-stitched-in-pink.jpg?h=6eb229a4&amp;itok=uyh2VsbO"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/availability-update-key-penn-state-player-practices-ahead-of-music-bowl/",
+      "title_cn": "Availability Update: Key Penn State Player Practices Ahead o",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-29",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/DSC01341-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/engineering/story/biomedical-engineering-professor-named-2027-ieee-fellow",
+      "title_cn": "Biomedical engineering professor named 2027 IEEE fellow",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-29",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/66992859-a9f1-481b-b85e-d5af95962bd6.jpg?h=e4f3b55e&amp;itok=z-NNsvOB"
+    },
+    {
+      "url": "https://www.psu.edu/news/campus-life/story/things-do-penn-state-dec-10-31",
+      "title_cn": "Things to Do at Penn State: Dec. 10-31",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-29",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/winters-glow-at-the-arboretum.png?h=d1c70903&amp;itok=I8P_oyo0"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/ncaa-extending-transfer-portal-window-by-several-weeks/",
+      "title_cn": "NCAA Extending Transfer Portal Window by Several Weeks",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-29",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/11/Screenshot-2026-11-14-at-11.51.17-PM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/huck-institutes-life-sciences/story/huck-institutes-names-inaugural-cohort-distinguished-affiliates",
+      "title_cn": "Huck Institutes names inaugural cohort of Distinguished Affi",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-29",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/09/huck-inst_4x3.jpg?h=18b94d83&amp;itok=z5JZQ9iG"
     }
   ],
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
