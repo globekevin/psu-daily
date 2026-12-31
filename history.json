@@ -9479,9 +9479,56 @@
       "source": "Nittany Sports Now",
       "date": "2026-12-29",
       "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-3.44.01-PM.png"
+    },
+    {
+      "url": "https://www.psu.edu/news/bellisario-college-communications/story/influential-voices-explore-integrity-and-leadership-page",
+      "title_cn": "Influential voices to explore integrity and leadership at Pa",
+      "category": "传媒学院",
+      "source": "Penn State News",
+      "date": "2026-12-30",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/2027pagecenterawardsnews.jpeg?h=84071268&amp;itok=1m2TVdlF"
+    },
+    {
+      "url": "https://www.psu.edu/news/arts-and-architecture/story/architecture-professors-firm-named-among-forbes-top-residential",
+      "title_cn": "Architecture professor’s firm named among Forbes top residen",
+      "category": "演出预告",
+      "source": "Penn State News",
+      "date": "2026-12-30",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/wc_psnews.jpg?h=b78320da&amp;itok=IMzCOHmO"
+    },
+    {
+      "url": "https://www.psu.edu/news/student-affairs/story/gift-rams-support-penn-state-student-emergency-medical-technicians",
+      "title_cn": "Gift from Rams to support Penn State student emergency medic",
+      "category": "校友活动",
+      "source": "Penn State News",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://nittanysportsnow.com/2026/12/penn-state-hc-explains-why-josiah-zayas-didnt-play/",
+      "title_cn": "Penn State HC Explains Why Josiah Zayas Didn’t Play",
+      "category": "体育动态",
+      "source": "Nittany Sports Now",
+      "date": "2026-12-30",
+      "image_url": "https://nittanysportsnow.com/wp-content/uploads/2026/10/DSC05599-scaled.jpg"
+    },
+    {
+      "url": "https://www.psu.edu/news/faculty-and-staff/story/new-mentoring-lunch-and-learn-series-launch-jan-20",
+      "title_cn": "New Mentoring Lunch and Learn series to launch Jan. 20",
+      "category": "行政人事",
+      "source": "Penn State News",
+      "date": "2026-12-30",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2025/05/img_4236_kyle-elliott.jpeg?h=e03bd1e4&amp;itok=PyuV8ptj"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip",
+      "title_cn": "New way to connect ultrathin transistors could fit more comp",
+      "category": "科研成果",
+      "source": "Penn State News",
+      "date": "2026-12-30",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/natureelectronics02-devicefab_s_4x3.jpg?h=5fef6aa2&amp;itok=eOlTH8fy"
     }
   ],
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "version": 1,
   "notes": "Tracks URLs already shown on the site to avoid duplicates."
 }
